@@ -45,7 +45,9 @@ const products = [
       ["IMG-20260507-WA0002.webp", "Cestas y piezas decorativas artesanales en una estantería"],
       ["IMG_20261026_102637.webp", "Cestas y piezas decorativas artesanales en una estantería"],
       ["IMG_20261026_102714.webp", "Cestas y piezas decorativas artesanales en una estantería"],
-      ["IMG_20261026_102654.webp", "Cestas y piezas decorativas artesanales en una estantería"]
+      ["IMG_20261026_102654.webp", "Cestas y piezas decorativas artesanales en una estantería"],
+      ["IMG-20260630-WA0000.webp", "Soporte artesanal de yute junto a paraguas"],
+      ["IMG-20260625-WA0015.webp", "Pieza cónica tejida con fibras naturales"]
     ]
   },
   {
@@ -64,7 +66,10 @@ const products = [
       ["IMG_20260630_132303.webp", "Escultura circular de fibras naturales"],
       ["IMG_20260630_132333.webp", "Composición artesanal de fibras y flores"],
       ["IMG_20261026_102839.webp", "Pequeños detalles decorativos artesanales"],
-      ["IMG_20261026_102734.webp", "Detalle de piezas artesanales expuestas en el hogar"]
+      ["IMG_20261026_102734.webp", "Detalle de piezas artesanales expuestas en el hogar"],
+      ["IMG_20260515_164801.webp", "Bicicleta decorativa artesanal vista de lado"],
+      ["IMG_20260515_164826.webp", "Detalle de la bicicleta decorativa hecha a mano"],
+      ["bici.webp", "Bicicleta decorativa de fibras naturales con flores secas"]
     ]
   },
   {
@@ -82,35 +87,6 @@ const products = [
       ["jarronbig.webp", "Jarrón grande de fibras naturales con hierbas secas"],
       ["jarrondelgado.webp", "Jarrón alargado de fibras naturales con ramas secas"],
       ["redondo.webp", "Jarrón pequeño y redondo con flores secas"]
-    ]
-  },
-  {
-    title: "Bicicleta decorativa",
-    category: "Detalles originales",
-    filter: "hogar",
-    description: "Una pequeña pieza decorativa hecha a mano, ideal para dar un acento original a cualquier composición.",
-    images: [
-      ["IMG_20260515_164801.webp", "Bicicleta decorativa artesanal vista de lado"],
-      ["IMG_20260515_164826.webp", "Detalle de la bicicleta decorativa hecha a mano"],
-      ["bici.webp", "Bicicleta decorativa de fibras naturales con flores secas"]
-    ]
-  },
-  {
-    title: "Soportes de fibras naturales",
-    category: "Hogar y decoración",
-    filter: "hogar",
-    description: "Piezas revestidas en yute que suman textura y calidez a la entrada o a un rincón de casa.",
-    images: [
-      ["IMG-20260630-WA0000.webp", "Soporte artesanal de yute junto a paraguas"]
-    ]
-  },
-  {
-    title: "Piezas tejidas con detalle",
-    category: "Decoración artesanal",
-    filter: "hogar",
-    description: "Creaciones de inspiración natural, hechas con paciencia y atención a cada acabado.",
-    images: [
-      ["IMG-20260625-WA0015.webp", "Pieza cónica tejida con fibras naturales"]
     ]
   }
 ];
