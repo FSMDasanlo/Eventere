@@ -5,13 +5,24 @@ const products = [
     filter: "celebraciones",
     description: "Fibras naturales y formas circulares para crear un camino o un rincón especial en una celebración.",
     images: [
-      ["alfombra_1_arco.png", "Alfombras circulares artesanales en un camino con arco floral"],
-      ["alfombra_1_atardecer.png", "Alfombras artesanales en una ceremonia al atardecer"],
-      ["alfombra_1_mejorada.png", "Detalle de alfombras circulares para una ceremonia"],
-      ["IMG_20260622_102311.jpg", "Alfombras circulares colocadas en el interior de una vivienda"],
-      ["IMG_20260622_102323.jpg", "Vista de las alfombras artesanales en una estancia"],
-      ["IMG_20260622_102346.jpg", "Alfombras artesanales junto a un sofá"],
-      ["IMG_20260622_102349.jpg", "Detalle de la composición de alfombras circulares"]
+      ["alfombra_1_arco.webp", "Alfombras circulares artesanales en un camino con arco floral"],
+      ["alfombra_1_atardecer.webp", "Alfombras artesanales en una ceremonia al atardecer"],
+      ["alfombra_1_mejorada.webp", "Detalle de alfombras circulares para una ceremonia"],
+      ["IMG_20260622_102311.webp", "Alfombras circulares colocadas en el interior de una vivienda"],
+      ["IMG_20260622_102323.webp", "Vista de las alfombras artesanales en una estancia"],
+      ["IMG_20260622_102346.webp", "Alfombras artesanales junto a un sofá"],
+      ["IMG_20260622_102349.webp", "Detalle de la composición de alfombras circulares"]
+    ]
+  },
+  {
+    title: "Detalles para celebraciones",
+    category: "Celebraciones",
+    filter: "celebraciones",
+    description: "Cestas, jarrones y detalles de fibras naturales para acompañar momentos especiales.",
+    images: [
+      ["img1.webp", "Composición de cestas, jarrones y accesorios para una celebración"],
+      ["img2.webp", "Mesa decorada con cestas, flores y accesorios para una celebración"],
+      ["img3.webp", "Detalle de una cesta con sombrillas y jarrones en una celebración"]
     ]
   },
   {
@@ -20,21 +31,21 @@ const products = [
     filter: "hogar",
     description: "Cestas, bandejas y organizadores de fibras naturales para aportar textura y orden a los espacios.",
     images: [
-      ["IMG-20260507-WA0000.jpg", "Cesta artesanal con detalles decorativos"],
-      ["IMG_20260630_130958.jpg", "Cesta alta tejida con fibras naturales"],
-      ["IMG_20260630_131009.jpg", "Vista de una cesta alta artesanal"],
-      ["IMG_20260630_132101.jpg", "Bandeja rectangular artesanal"],
-      ["IMG_20260630_132114.jpg", "Cesta rectangular forrada y tejida a mano"],
-      ["IMG_20260630_132136.jpg", "Conjunto de cestas de distintos tamaños"],
-      ["IMG_20260630_132145.jpg", "Cestas redondas y rectangulares de fibras naturales"],
-      ["IMG_20260630_132238.jpg", "Cesta cuadrada para guardar pequeños objetos"],
-      ["IMG_20260630_132247.jpg", "Detalle de una cesta rectangular tejida"],
-      ["IMG_20261026_102747.jpg", "Jarro artesanal de fibras naturales y bandejas"],
-      ["IMG_20261026_102815.jpg", "Jarroncito para adorno en aseos"],
-      ["IMG-20260507-WA0002.jpg", "Cestas y piezas decorativas artesanales en una estantería"],
-      ["IMG_20261026_102637.jpg", "Cestas y piezas decorativas artesanales en una estantería"],
-      ["IMG_20261026_102714.jpg", "Cestas y piezas decorativas artesanales en una estantería"],
-      ["IMG_20261026_102654.jpg", "Cestas y piezas decorativas artesanales en una estantería"]
+      ["IMG-20260507-WA0000.webp", "Cesta artesanal con detalles decorativos"],
+      ["IMG_20260630_130958.webp", "Cesta alta tejida con fibras naturales"],
+      ["IMG_20260630_131009.webp", "Vista de una cesta alta artesanal"],
+      ["IMG_20260630_132101.webp", "Bandeja rectangular artesanal"],
+      ["IMG_20260630_132114.webp", "Cesta rectangular forrada y tejida a mano"],
+      ["IMG_20260630_132136.webp", "Conjunto de cestas de distintos tamaños"],
+      ["IMG_20260630_132145.webp", "Cestas redondas y rectangulares de fibras naturales"],
+      ["IMG_20260630_132238.webp", "Cesta cuadrada para guardar pequeños objetos"],
+      ["IMG_20260630_132247.webp", "Detalle de una cesta rectangular tejida"],
+      ["IMG_20261026_102747.webp", "Jarro artesanal de fibras naturales y bandejas"],
+      ["IMG_20261026_102815.webp", "Jarroncito para adorno en aseos"],
+      ["IMG-20260507-WA0002.webp", "Cestas y piezas decorativas artesanales en una estantería"],
+      ["IMG_20261026_102637.webp", "Cestas y piezas decorativas artesanales en una estantería"],
+      ["IMG_20261026_102714.webp", "Cestas y piezas decorativas artesanales en una estantería"],
+      ["IMG_20261026_102654.webp", "Cestas y piezas decorativas artesanales en una estantería"]
     ]
   },
   {
@@ -43,17 +54,17 @@ const products = [
     filter: "hogar",
     description: "Piezas con fibras, aros y formas naturales para dar un toque personal a una mesa o a un rincón.",
     images: [
-      ["IMG-20260507-WA0002.jpg", "Cestas y piezas decorativas artesanales en una estantería"],
-      ["IMG-20260507-WA0003.jpg", "Composición de cestas y decoración de fibras"],
-      ["IMG-20260507-WA0004.jpg", "Detalle de piezas artesanales expuestas en el hogar"],
-      ["IMG-20260519-WA0000.jpg", "Decoración circular de fibras naturales"],
-      ["IMG-20260519-WA0003.jpg", "Pequeños detalles decorativos artesanales"],
-      ["IMG-20260522-WA0002.jpg", "Pieza decorativa circular hecha con fibras naturales"],
-      ["IMG-20260522-WA0009.jpg", "Detalle circular artesanal presentado en una estantería"],
-      ["IMG_20260630_132303.jpg", "Escultura circular de fibras naturales"],
-      ["IMG_20260630_132333.jpg", "Composición artesanal de fibras y flores"],
-      ["IMG_20261026_102839.jpg", "Pequeños detalles decorativos artesanales"],
-      ["IMG_20261026_102734.jpg", "Detalle de piezas artesanales expuestas en el hogar"]
+      ["IMG-20260507-WA0002.webp", "Cestas y piezas decorativas artesanales en una estantería"],
+      ["IMG-20260507-WA0003.webp", "Composición de cestas y decoración de fibras"],
+      ["IMG-20260507-WA0004.webp", "Detalle de piezas artesanales expuestas en el hogar"],
+      ["IMG-20260519-WA0000.webp", "Decoración circular de fibras naturales"],
+      ["IMG-20260519-WA0003.webp", "Pequeños detalles decorativos artesanales"],
+      ["IMG-20260522-WA0002.webp", "Pieza decorativa circular hecha con fibras naturales"],
+      ["IMG-20260522-WA0009.webp", "Detalle circular artesanal presentado en una estantería"],
+      ["IMG_20260630_132303.webp", "Escultura circular de fibras naturales"],
+      ["IMG_20260630_132333.webp", "Composición artesanal de fibras y flores"],
+      ["IMG_20261026_102839.webp", "Pequeños detalles decorativos artesanales"],
+      ["IMG_20261026_102734.webp", "Detalle de piezas artesanales expuestas en el hogar"]
     ]
   },
   {
@@ -62,8 +73,15 @@ const products = [
     filter: "hogar",
     description: "Jarrones vestidos con texturas naturales, pensados para acompañar ramas y flores secas.",
     images: [
-      ["IMG_20260630_161154.jpg", "Jarrón artesanal de fibras naturales con ramas secas"],
-      ["IMG_20260911_211203.jpg", "Jarrón alto de fibras con flores secas"]
+      ["IMG_20260630_161154.webp", "Jarrón artesanal de fibras naturales con ramas secas"],
+      ["IMG_20260911_211203.webp", "Jarrón alto de fibras con flores secas"],
+      ["3jarrones.webp", "Conjunto de jarrones de fibras con plantas y flores secas"],
+      ["3jarronesb.webp", "Otra vista del conjunto de jarrones de fibras naturales"],
+      ["jarronbajo.webp", "Jarrón bajo de fibras naturales"],
+      ["jarronbajoconplanta.webp", "Jarrón bajo de fibras naturales con una planta"],
+      ["jarronbig.webp", "Jarrón grande de fibras naturales con hierbas secas"],
+      ["jarrondelgado.webp", "Jarrón alargado de fibras naturales con ramas secas"],
+      ["redondo.webp", "Jarrón pequeño y redondo con flores secas"]
     ]
   },
   {
@@ -72,8 +90,9 @@ const products = [
     filter: "hogar",
     description: "Una pequeña pieza decorativa hecha a mano, ideal para dar un acento original a cualquier composición.",
     images: [
-      ["IMG_20260515_164801.jpg", "Bicicleta decorativa artesanal vista de lado"],
-      ["IMG_20260515_164826.jpg", "Detalle de la bicicleta decorativa hecha a mano"]
+      ["IMG_20260515_164801.webp", "Bicicleta decorativa artesanal vista de lado"],
+      ["IMG_20260515_164826.webp", "Detalle de la bicicleta decorativa hecha a mano"],
+      ["bici.webp", "Bicicleta decorativa de fibras naturales con flores secas"]
     ]
   },
   {
@@ -82,7 +101,7 @@ const products = [
     filter: "hogar",
     description: "Piezas revestidas en yute que suman textura y calidez a la entrada o a un rincón de casa.",
     images: [
-      ["IMG-20260630-WA0000.jpg", "Soporte artesanal de yute junto a paraguas"]
+      ["IMG-20260630-WA0000.webp", "Soporte artesanal de yute junto a paraguas"]
     ]
   },
   {
@@ -91,7 +110,7 @@ const products = [
     filter: "hogar",
     description: "Creaciones de inspiración natural, hechas con paciencia y atención a cada acabado.",
     images: [
-      ["IMG-20260625-WA0015.jpg", "Pieza cónica tejida con fibras naturales"]
+      ["IMG-20260625-WA0015.webp", "Pieza cónica tejida con fibras naturales"]
     ]
   }
 ];
@@ -119,7 +138,7 @@ function renderProducts() {
     return `
       <article class="product-card" data-category="${product.filter}">
         <button class="product-image-button" type="button" data-product="${index}" aria-label="Ver galería de ${product.title}">
-          <img src="img/${image}" alt="${alt}" loading="lazy">
+          <img src="img/webp/${image}" alt="${alt}" loading="lazy">
           <span class="image-count" aria-hidden="true">▧ ${product.images.length} ${product.images.length === 1 ? "foto" : "fotos"}</span>
         </button>
         <div class="product-meta">
@@ -135,7 +154,7 @@ function renderProducts() {
 function showImage(index) {
   activeImageIndex = (index + activeProduct.images.length) % activeProduct.images.length;
   const [filename, alt] = activeProduct.images[activeImageIndex];
-  dialogImage.src = `img/${filename}`;
+  dialogImage.src = `img/webp/${filename}`;
   dialogImage.alt = alt;
   galleryCount.textContent = `${activeImageIndex + 1} de ${activeProduct.images.length}`;
   galleryThumbnails.querySelectorAll(".gallery-thumb").forEach((button, thumbIndex) => {
@@ -152,7 +171,7 @@ function openGallery(productIndex) {
   dialogInterest.href = whatsappUrl(activeProduct.title);
   galleryThumbnails.innerHTML = activeProduct.images.map(([filename, alt], index) => `
     <button class="gallery-thumb${index === 0 ? " is-active" : ""}" type="button" data-image="${index}" aria-label="Mostrar imagen ${index + 1}: ${alt}" aria-current="${index === 0 ? "true" : "false"}">
-      <img src="img/${filename}" alt="" loading="lazy">
+      <img src="img/webp/${filename}" alt="" loading="lazy">
     </button>`).join("");
   showImage(0);
   dialog.showModal();
